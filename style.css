@@ -1,0 +1,66 @@
+:root {
+    /* Colors */
+    --color-background-dark: hsl(212, 45%, 89%);
+    --color-background-ligth: hsl(0, 0%, 100%);
+    --color-title: hsl(218, 44%, 22%);
+    --color-text: hsl(216, 15%, 48%);
+
+    /* Fonts */
+    --font-size-large: 22px;
+    --font-size-normal: 15px;
+    --font-bold: 700;
+    --font-regular: 400;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--color-background-dark);
+    color: var(--color-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: "Outfit", sans-serif;
+    font-style: normal;
+    font-size: var(--font-size-normal);
+    font-weight: var(--font-regular);
+}
+
+.wrapper {
+    width: min-content;
+    padding: 16px 16px 40px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background: var(--color-background-ligth);
+    border-radius: 20px;
+}
+
+.image {
+    width: 288px;
+    height: 288px;
+    border-radius: 10px;
+}
+
+.text-box {
+    padding-inline: 16px;
+    text-align: center;
+}
+
+.title {
+    color: var(--color-title);
+    margin-bottom: 16px;
+    font-size: var(--font-size-large);
+    font-weight: var(--font-bold);
+    line-height: 120%;
+}
+
+.description {
+    line-height: 140%;
+    letter-spacing: 0.2px;
+}
